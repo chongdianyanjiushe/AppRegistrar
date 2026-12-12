@@ -1,0 +1,4 @@
+# Only needed to regenerate assets / build the exe.
+# App Registrar itself runs on the Python standard library alone.
+Pillow>=10.0
+pyinstaller>=6.0
